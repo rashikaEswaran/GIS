@@ -1,0 +1,163 @@
+:root {
+  --primary-blue: #0066cc;
+  --primary-dark: #004499;
+  --forest-green: #00aa44;
+  --forest-dark: #008833;
+  --warning-amber: #ff9900;
+  --danger-red: #cc0000;
+  --success-green: #00cc66;
+  --bg-dark: #1a1a2e;
+  --bg-darker: #16213e;
+  --bg-panel: #0f3460;
+  --text-light: #e8e8e8;
+  --text-muted: #a0a0a0;
+  --border-color: #2a4a6a;
+  --card-bg: rgba(15, 52, 96, 0.8);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-darker) 100%);
+  color: var(--text-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-darker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-blue);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 102, 204, 0.4);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, var(--forest-green) 0%, var(--forest-dark) 100%);
+  color: white;
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 170, 68, 0.4);
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, var(--warning-amber) 0%, #cc7a00 100%);
+  color: #1a1a2e;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-light);
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.2);
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.alert {
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alert-warning {
+  background: rgba(255, 153, 0, 0.15);
+  border: 1px solid var(--warning-amber);
+  color: var(--warning-amber);
+}
+
+.alert-danger {
+  background: rgba(204, 0, 0, 0.15);
+  border: 1px solid var(--danger-red);
+  color: var(--danger-red);
+}
+
+.alert-success {
+  background: rgba(0, 204, 102, 0.15);
+  border: 1px solid var(--success-green);
+  color: var(--success-green);
+}
+
+.map-container {
+  height: 100%;
+  width: 100%;
+}
+
+.leaflet-container {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.leaflet-control-attribution {
+  background: rgba(0, 0, 0, 0.5) !important;
+  color: var(--text-muted) !important;
+}
+
+.hover-item:hover {
+  background: rgba(0, 102, 204, 0.2) !important;
+}
